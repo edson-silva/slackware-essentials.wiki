@@ -36,6 +36,17 @@ No passwd nos temos uma lista de usuarios. Estes usuarios são separados em colu
 
 ![](https://linuxhint.com/wp-content/uploads/2022/07/word-image-191728-1-768x381.png) 
 
+No etc/passwd temos uma lista de usuarios. Este arquivo é separado em colunas. Na segunda linha a senha. Depois ID do usuário, depois ID do grupo. Um possível nome do usuário. O Diretório Home dele e por últimos nós temos aqui /bin/bash que define qual é o shell que o usuario vai ter quando se logar no sistema. 
+
+Podemos ver que existe outros tipos de shell. Existe o /bin/false que seria um falso shell. Este usuário não vai ter um shell. O /usr/sbin/nologin também não esta disponível. São falsos shells, e quando coloca isto quer dizer que o usuário não deve logar no sistema. 
+
+O bash é o shell mais utilizado no linux. Outra coisa importante para se saber é a sequência de scripts durante a carga do sistema. Quando o sistema ele lê, ele é carregado, ele vai olhar principalmente o arquivo /etc/profile. Este arquivo profile ele vai definir alguns parâmetros, ele vai definir um ambiente quando o usuário vai ter acesso quando ele logar em um shell. Cada profile vai ter uma sequência, vai ter um script diferente. Este arquivo é onde dedine as variáveis do sistema. Este arquivo não deve ser editado. Ele é onde define todo o ambiente do sistema. o etc/profile costuma ler o profile.d aqui temos outros escripts que costumas ser editados. É preciso pensar que estas são configurações globais, ou seja, afetam todos os usuários do sistema. Tanto etc/profile e etc/profile.d vão definir o ambiente de maneira geral. Depois de executar o profile e profile.d, depois que eles são carregados a máquina pode executar alguns scripts que estão no dirfetório home do usuário. 
+
+https://ubunlog.com/wp-content/uploads/2018/01/bashrc-con-simbolo.jpg
+
+
+
+
 
 
 
