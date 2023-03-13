@@ -108,7 +108,7 @@ No topo da hierarquia do linux existe um diretório raiz nomeado simplesmente co
 ![](https://www.google.com.br/url?sa=i&url=https%3A%2F%2Fwww.linuxyogi.com%2Flinux-directory-structure-file-system-hierarchy%2F&psig=AOvVaw1rFEOSTad9fMqJhWJqJa58&ust=1678829138013000&source=images&cd=vfe&ved=0CBAQjRxqFwoTCOjUj4Xs2f0CFQAAAAAdAAAAABAP)
 
 
-
+Essa é a representação básica de arquivos 
 
 
  
