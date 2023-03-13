@@ -7,12 +7,6 @@ O prompt do shell pode variar dependendo do usuario que esta utilizando o sistem
 
 Ele é conhecido como usuario root. Durante a exexcucao do bash são mantidas algumas variaveis especiais que contém alguma informação importante para a execucao do shell.
 
-Profile afeta tudo. O /profile e o /profile.d. Depois disso a maquina executa alguns scripts que estão no home. Podemos também procurar pelo .profile
-
-
-
-
-
 
 Em uma distribuição Debian nos 
 
@@ -47,15 +41,20 @@ No etc/passwd temos uma lista de usuarios. Este arquivo é separado em colunas. 
 
 Podemos ver que existe outros tipos de shell. Existe o /bin/false que seria um falso shell. Este usuário não vai ter um shell. O /usr/sbin/nologin também não esta disponível. São falsos shells, e quando coloca isto quer dizer que o usuário não deve logar no sistema. 
 
-O bash é o shell mais utilizado no linux. Outra coisa importante para se saber é a sequência de scripts durante a carga do sistema. Quando o sistema ele lê, ele é carregado, ele vai olhar principalmente o arquivo /etc/profile. Este arquivo profile ele vai definir alguns parâmetros, ele vai definir um ambiente quando o usuário vai ter acesso quando ele logar em um shell. Cada profile vai ter uma sequência, vai ter um script diferente. Este arquivo é onde dedine as variáveis do sistema. Este arquivo não deve ser editado. Ele é onde define todo o ambiente do sistema. o etc/profile costuma ler o profile.d aqui temos outros escripts que costumas ser editados. É preciso pensar que estas são configurações globais, ou seja, afetam todos os usuários do sistema. Tanto etc/profile e etc/profile.d vão definir o ambiente de maneira geral. Depois de executar o profile e profile.d, depois que eles são carregados a máquina pode executar alguns scripts que estão no dirfetório home do usuário. 
+O bash é o shell mais utilizado no linux. Outra coisa importante para se saber é a sequência de scripts durante a carga do sistema. Quando o sistema ele lê, ele é carregado, ele vai olhar principalmente o arquivo /etc/profile. Este arquivo profile ele vai definir alguns parâmetros, ele vai definir um ambiente quando o usuário vai ter acesso quando ele logar em um shell. Cada profile vai ter uma sequência, vai ter um script diferente. Este arquivo é onde dedine as variáveis do sistema. Este arquivo não deve ser editado. Ele é onde define todo o ambiente do sistema. o etc/profile costuma ler o profile.d aqui temos outros escripts que costumas ser editados. É preciso pensar que estas são configurações globais, ou seja, afetam todos os usuários do sistema. Tanto etc/profile e etc/profile.d vão definir o ambiente de maneira geral. Depois de executar o profile e profile.d, depois que eles são carregados a máquina pode executar alguns scripts que estão no dirfetório home do usuário.
+
+Profile afeta tudo. O /profile e o /profile.d. Depois disso a maquina executa alguns scripts que estão no home. Podemos também procurar pelo .profile
+
 
 ![](https://ubunlog.com/wp-content/uploads/2018/01/bashrc-con-simbolo.jpg)
 
 O $PATH vai definir o caminho de execução dos programas. O Diretório $HOME do usuário. Se eu fizer o echo $HOME eu vou ver o diretório home que pode ser o /rooot
 
 
+Todas as vezes que executamos o BASH executamos o arquivo bash.rc. E o bash.rc é onde podemos editar para colocar algumas coisas que você quer customizar o sistema operacional. Cada linux vai ter uma configuração diferente. 
 
 
+![](https://www.google.com.br/url?sa=i&url=https%3A%2F%2Fwww.digitalocean.com%2Fcommunity%2Ftutorials%2Fbashrc-file-in-linux&psig=AOvVaw05IJ65pPcsQLqJr3v74l40&ust=1678808436732000&source=images&cd=vfe&ved=0CBAQjRxqFwoTCMCm-_We2f0CFQAAAAAdAAAAABAh)
 
 
 
