@@ -7,6 +7,13 @@ O prompt do shell pode variar dependendo do usuario que esta utilizando o sistem
 
 Ele é conhecido como usuario root. Durante a exexcucao do bash são mantidas algumas variaveis especiais que contém alguma informação importante para a execucao do shell.
 
+Profile afeta tudo. O /profile e o /profile.d. Depois disso a maquina executa alguns scripts que estão no home. Podemos também procurar pelo .profile
+
+
+
+
+
+
 Em uma distribuição Debian nos 
 
 A variavel $PS1. As mudanças na variável $PS1 não são definitivas. Sempre quando desligar a máquina esta configuracação vai desaparecer. 
@@ -44,7 +51,7 @@ O bash é o shell mais utilizado no linux. Outra coisa importante para se saber 
 
 ![](https://ubunlog.com/wp-content/uploads/2018/01/bashrc-con-simbolo.jpg)
 
-
+O $PATH vai definir o caminho de execução dos programas. O Diretório $HOME do usuário. Se eu fizer o echo $HOME eu vou ver o diretório home que pode ser o /rooot
 
 
 
