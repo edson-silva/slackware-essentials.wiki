@@ -12,6 +12,8 @@ Em uma distribuição Debian nos
 
 A variavel $PS1. As mudanças na variável $PS1 não são definitivas. Sempre quando desligar a máquina esta configuracação vai desaparecer. 
 
+
+
 Em ReatHat em Fedora e Centos existe um comando YUM e no YUM existe o pacote whatprovides. 
 
 
@@ -57,7 +59,35 @@ Todas as vezes que executamos o BASH executamos o arquivo bash.rc. E o bash.rc �
 ![](https://www.google.com.br/url?sa=i&url=https%3A%2F%2Fwww.digitalocean.com%2Fcommunity%2Ftutorials%2Fbashrc-file-in-linux&psig=AOvVaw05IJ65pPcsQLqJr3v74l40&ust=1678808436732000&source=images&cd=vfe&ved=0CBAQjRxqFwoTCMCm-_We2f0CFQAAAAAdAAAAABAh)
 
 
+No bash.rc podemos alterar alguns arquivos para customizar. Um exemplo são a alias para ficar colorida. Ou para mudar alguns comandos. A maneira que eu tenho para tudo isso ficar permanente no shell é editar o bash.rc. Eu posso inclusive no bash.rc também colocar o comando echo com uma saldaçao. Por exemplo. Nos podemos mexer nestes arquivos, podemos customizar estes arquivos dentro do diretório home. O Bash history é um arquivo que mantém todos os comandos que foram digitados pelo bash. O comando é o .bash_history.  Pode-se também no history também ir no comando man e encontrar todoas as opções que existem no history. 
 
+Se eu por exemplo usar o sinal de exclamação (!) ele vai trazer o último comando. Exemplo: !history - roda o ultimo comando digitado. 
+
+Pode-se também utilizar o !?palavra (auxilia a encontrar uma determinada palavra no history). 
+
+Se eu der um comando history | grep grub este comando vai trazer tudo que existe de grub que eu digitei no shell. 
+
+E a vaiavel que serve para gravar os comandos digitados é o comando $HISTIFILE esta variável define quais os comandos 
+
+PWD define quais os diretórios correntes. Vai definir quais os diretórios correntes. 
+
+Variáveis - as variáveis no mundo linux podem ser criados a qualquer momento. Exemplo: eu posso criar uma variável chamada LIVRO="Certificacao Linux"  se eu der um echo $LIVRO vair vir a mensagem Certificacao Linux
+
+Porém, neste caso, só este bash que esta em sexecução neste momento é capaz de mostrar esta variável. Qualquer programa filho do shell não vai ter acesso a esta variável a menos que eu exporte esta variável com o comando export
+
+Toda vez que eu crio uma variável esta variável esta presa dentro do contexto do shell. Só este bash que é capaz de ler esta variável livro que eu acabei de criar, porque ela existe somente dentro do contexto do shell. Só este bash que é capaz de ler esta variável livro que eu acabei de criar. Porque ela so existe dentro do programa shell que eu criei agora. 
+
+Se eu der um comando pstree por exemplo, esse bash ele tem acesso a variável livro. 
+
+O export pode ser usado também para criar e exportar uma variável ao mesmo tempo. Todos os arquivos que estiverem abaixo desta variável na qual foi acrescentado o export poderá receber os dados dela. Se eu der um unset esta variável passa a não existir mais. 
+
+Vamos ver a diferença entre aspas simples e aspas duplas. Se eu colocar aspas simples inves de aspas duplas, nas aspas simples vai ser interpretado literalmente. 
+
+
+
+
+
+ 
 
 
 
