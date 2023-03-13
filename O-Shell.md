@@ -1,4 +1,4 @@
-
+![](https://www.google.com.br/url?sa=i&url=https%3A%2F%2Fwww.preprogrammer.com%2Flinux-filesystem-hierarchy-standard%2F&psig=AOvVaw1rFEOSTad9fMqJhWJqJa58&ust=1678829138013000&source=images&cd=vfe&ved=0CBAQjRxqFwoTCOjUj4Xs2f0CFQAAAAAdAAAAABAV)
 O shell (Anotações de Aula) Curso Uirá Ribeiro
 
 Todo o computador necessita de uma interface humana, no linux a mais simples dela é o shell. Em termos técnicos, o shell é um interpretador de comandos que analisa o texto digitado na linha de comandos e os executa produzindo algum resultado. 
