@@ -42,7 +42,7 @@ Podemos ver que existe outros tipos de shell. Existe o /bin/false que seria um f
 
 O bash é o shell mais utilizado no linux. Outra coisa importante para se saber é a sequência de scripts durante a carga do sistema. Quando o sistema ele lê, ele é carregado, ele vai olhar principalmente o arquivo /etc/profile. Este arquivo profile ele vai definir alguns parâmetros, ele vai definir um ambiente quando o usuário vai ter acesso quando ele logar em um shell. Cada profile vai ter uma sequência, vai ter um script diferente. Este arquivo é onde dedine as variáveis do sistema. Este arquivo não deve ser editado. Ele é onde define todo o ambiente do sistema. o etc/profile costuma ler o profile.d aqui temos outros escripts que costumas ser editados. É preciso pensar que estas são configurações globais, ou seja, afetam todos os usuários do sistema. Tanto etc/profile e etc/profile.d vão definir o ambiente de maneira geral. Depois de executar o profile e profile.d, depois que eles são carregados a máquina pode executar alguns scripts que estão no dirfetório home do usuário. 
 
-https://ubunlog.com/wp-content/uploads/2018/01/bashrc-con-simbolo.jpg
+![](https://ubunlog.com/wp-content/uploads/2018/01/bashrc-con-simbolo.jpg)
 
 
 
