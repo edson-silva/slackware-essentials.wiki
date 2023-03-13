@@ -111,8 +111,6 @@ No topo da hierarquia do linux existe um diretório raiz nomeado simplesmente co
 
 
 
-
-
  
 
 
