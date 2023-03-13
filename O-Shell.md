@@ -9,6 +9,11 @@ Ele é conhecido como usuario root. Durante a exexcucao do bash são mantidas al
 
 Em uma distribuição Debian nos 
 
+
+
+
+
+
 A variavel $PS1. As mudanças na variável $PS1 não são definitivas. Sempre quando desligar a máquina esta configuracação vai desaparecer. 
 ![](https://www.google.com.br/url?sa=i&url=https%3A%2F%2Fwww.linuxyogi.com%2Flinux-directory-structure-file-system-hierarchy%2Fpsig=AOvVaw1rFEOSTad9fMqJhWJqJa58&ust=1678829138013000&source=images&cd=vfe&ved=0CBAQjRxqFwoTCOjUj4Xs2f0CFQAAAAAdAAAAABAP)
 
@@ -108,9 +113,7 @@ No topo da hierarquia do linux existe um diretório raiz nomeado simplesmente co
 ![](https://www.google.com.br/url?sa=i&url=https%3A%2F%2Fwww.linuxyogi.com%2Flinux-directory-structure-file-system-hierarchy%2F&psig=AOvVaw1rFEOSTad9fMqJhWJqJa58&ust=1678829138013000&source=images&cd=vfe&ved=0CBAQjRxqFwoTCOjUj4Xs2f0CFQAAAAAdAAAAABAP)
 
 
-Essa é a representação básica de arquivos 
-
-
+Essa é a representação básica de hierarquia de arquivos do linux. No topo nós temos o root ou raiz da árvore de diretórios representados pela / . A partir deste diretório nós temos o diretório bin que contém os binários de uso geral. No /boot nós temos arquivos necessários para a carga do sistema, bem como a imagem do Kernel que é carregada durante a carga. O diretório dev é um diretório especial chamado de pseudo file system que mantém uma abstração do hardware dos dispositivos conectados na máquina como HDs, mouse, teclados, tela, etc, como se fosse um arquivo, de forma que facilita o acesso e o uso dos dispositivo.   
  
 
 
