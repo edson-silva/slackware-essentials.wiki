@@ -7,7 +7,6 @@ O prompt do shell pode variar dependendo do usuario que esta utilizando o sistem
 
 Ele é conhecido como usuario root. Durante a exexcucao do bash são mantidas algumas variaveis especiais que contém alguma informação importante para a execucao do shell.
 
-
 Em uma distribuição Debian nos 
 
 A variavel $PS1. As mudanças na variável $PS1 não são definitivas. Sempre quando desligar a máquina esta configuracação vai desaparecer. 
@@ -82,6 +81,33 @@ Se eu der um comando pstree por exemplo, esse bash ele tem acesso a variável li
 O export pode ser usado também para criar e exportar uma variável ao mesmo tempo. Todos os arquivos que estiverem abaixo desta variável na qual foi acrescentado o export poderá receber os dados dela. Se eu der um unset esta variável passa a não existir mais. 
 
 Vamos ver a diferença entre aspas simples e aspas duplas. Se eu colocar aspas simples inves de aspas duplas, nas aspas simples vai ser interpretado literalmente. 
+
+
+Como procurar ajuda no shell
+
+O info também pode ser utilizado para conseguir ajuda no linux. O info geralmente existe só para os comandos oficiais do linux. 
+
+Uma outra forma são os How-To. Nem sempre as distribuições tstalam os How-Tos como padrão.O How-To é uma fonte de informação do linux. 
+
+Comando Locate - Por exemplo eu quero localizar o Ping.  Ele cria uma base de dados, ele roda todas as noites para criar uma base de dados. É util quando se esta procurando um arquivo no sistema. Pode-se forçar uma atualização na base de dados. 
+
+O updatedb ele atualiza a base de dados do locate. 
+
+
+Navegando nos Diretórios do Linux
+
+O Filesystem Hierarchy Standard (FHS) - padrão de hierarquia de arquivos - é um padrão de hierarquia de arquivos - é um padrão mantido pela Linux Foundation que define a estrutura dos diretórios e seu conteúdo de Sistemas Unix-Like. 
+
+Arvote de Diretórios - 
+
+Comparando com o Windows, a organização dos diretórios no Linux é um pouco mais complexa. O sistema de arquivos no Linux é semelhante a uma árvore de cabeça para baixo.
+
+No topo da hierarquia do linux existe um diretório raiz nomeado simplesmente como root e identificado como o sinal "/"
+
+
+![](https://www.google.com.br/url?sa=i&url=https%3A%2F%2Fwww.linuxyogi.com%2Flinux-directory-structure-file-system-hierarchy%2F&psig=AOvVaw1rFEOSTad9fMqJhWJqJa58&ust=1678829138013000&source=images&cd=vfe&ved=0CBAQjRxqFwoTCOjUj4Xs2f0CFQAAAAAdAAAAABAP)
+
+
 
 
 
