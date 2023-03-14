@@ -3,7 +3,9 @@ O shell (Anotações de Aula) Curso Uirá Ribeiro
 
 Todo o computador necessita de uma interface humana, no linux a mais simples dela é o shell. Em termos técnicos, o shell é um interpretador de comandos que analisa o texto digitado na linha de comandos e os executa produzindo algum resultado. 
 
-O prompt do shell pode variar dependendo do usuario que esta utilizando o sistema no momento. O sinal $ significa que um usuario comum é que esta usando a máquina. O sinal # significa que o super usuario esta usando a máquina. O super usuário é o administrador do sistema linux. Ele é especfial porque tem poderes para fazer absolutamente tudo no sistema. 
+O prompt do shell pode variar dependendo do usuario que esta utilizando o sistema no momento. O sinal $ significa que um usuario comum é que esta usando a máquina. O sinal # significa que o super usuario esta usando a máquina. O super usuário é o administrador do sistema linux. Ele é especfial porque tem poderes para fazer absolutamente tudo no sistema.
+
+ 
 
 Ele é conhecido como usuario root. Durante a exexcucao do bash são mantidas algumas variaveis especiais que contém alguma informação importante para a execucao do shell.
 
@@ -107,7 +109,190 @@ No topo da hierarquia do linux existe um diretório raiz nomeado simplesmente co
 
 
 
-Essa é a representação básica de hierarquia de arquivos do linux. No topo nós temos o root ou raiz da árvore de diretórios representados pela / . A partir deste diretório nós temos o diretório bin que contém os binários de uso geral. No /boot nós temos arquivos necessários para a carga do sistema, bem como a imagem do Kernel que é carregada durante a carga. O diretório dev é um diretório especial chamado de pseudo file system que mantém uma abstração do hardware dos dispositivos conectados na máquina como HDs, mouse, teclados, tela, etc, como se fosse um arquivo, de forma que facilita o acesso e o uso dos dispositivo.   
+Essa é a representação básica de hierarquia de arquivos do linux. No topo nós temos o root ou raiz da árvore de diretórios representados pela / . A partir deste diretório nós temos o diretório bin que contém os binários de uso geral. No /boot nós temos arquivos necessários para a carga do sistema, bem como a imagem do Kernel que é carregada durante a carga. O diretório dev é um diretório especial chamado de pseudo file system que mantém uma abstração do hardware dos dispositivos conectados na máquina como HDs, mouse, teclados, tela,entre outros. Como se fosse um arquivo, de forma que facilita o acesso e o uso dos dispositivos. Este diretório é mantido pelo sistema Udev.   
+O diretório etc contém arquivos de configuração do sistema.Ali fica a lista de contas do usuário, senhas, configuração de rede, e outra infinidade de arquivos.
+
+No Diretório Home fica os diretórios dos usuários. Cada usuário tem um diretório no home onde ele pode, ler, escrever, guardar,seus próprios documentos. 
+
+No diretório Lib e as vezes nos temos um Lib64 existem as bibliotecas do sistema.
+ 
+O Diretório mnt serve para montar temporariamente o sistema de arquivos bem como o / mídia que está na representação, mas serve para montar os dispositivos removíveis como cd room, pendrive, entre outros. 
+
+O diretório opt serve para guardar softwares de terceiros. Como banco de dados oracle, softwares de scaniamento, entre outros.
+
+O Diretório proc é outro pseudo file system que contém arquivos que o kernel mantém, como configurações, parâmetros e diversas outras informações que o kernel disponibiliza para os usuários e aplicativos e comandos.
+
+O diretório root é o Home do super usuário.Este diretório as vezes existe ou as vezes ele não existe na distribuição. 
+
+O diretório sbin contem comandos de manutenção e supervisão do sistema. Ele é utilizado geralmente pelo superusuário o root.
+
+O Diretório tmp contém arquivos temporários que são apagados quando o sistema reinicia. 
+
+O diretório usr contém arquivos de usuários. 
+
+O diretório var contém informações variáveis. Lá possui muitos subdiretórios como arquivos de log, caixa postais, spool de impressões. 
+
+Vamos agora ver um pouco mais de cada um dos arquivos:
+
+/bin
+
+Arquivos Binários de comandos essenciais de usuários. Contém os comandos que podem ser utilizados pelos usuários e pelo administrador do sistema.
+Contém os comandos que podem ser utilizados pelos usuários e pelo administrador do sistema.
+São requeridos no modo mono-usuário ou de manutenção (single-user mode) e também pode conter comandos, que são utilizados indiretamente por alguns scripts. 
+
+/boot
+Arquivos necessários à carga do sistema. 
+Este diretório contém tudo o que é necessário para carregar o sistema, exceto os arquivos de configuração e o gerenciador de boot. 
+O /boot inclui o setor master de carga do sistema (master boot serctors) e arquivos de mapa de setor. A imagem do kernel geralmente fica neste diretório. 
+
+/dev
+Pseudo-Filesystem mantido pelo UDEV. Não existe fisicamente no disco. Dietório ondem ficam os arquivos que representam os disipositivos. Facilita o acesso aos dispositivos do sistema, como discos, cd-roms, disquetes, portas seriais, terminais, etc. 
+
+/ etc
+
+Arquivos necesários à configuração dos sistema São únicos e necessários para a carga. Arquivos com a lista de usuários, senhas, grupos, confifucação de rede e outros residem no /etc.
+
+/etc/opt -> configuração dos pacotes em /opt
+/etc/x11 -> configuração do xWindow
+/etc/skel -> Diretório padrão para criar diretórios HOME
+/etc/sgml -> configuração do SGML
+/etc/xml -> configurcação de xml
+
+/home  /root
+
+Geralmente é neste diretório onde ficam os diretórios locais dos usuários.
+O diretório /home descreve a localização sugerida para os diretórios locais dos usuários comuns
+
+./root -> diretório home do super-usuário. O diretório /home é onde o usuário manda. Ali ele tem plena liberdade para escrever, apagar arquivos dentro do seu diretório home. 
+
+
+/home    /root
+
+Geralmente é neste diretório onde ficam os diretórios locais dos usuários.
+O diretório /home descreve a localização sugerida para os diretórios locais dos usuários comuns. 
+./root -> diretório home do super-usuário. 
+
+
+/lib ou /lib<qual>
+Arquivos de bibliotecas essenciais ao sistema, utilizados pelos programas e módulos do kernel. Dependendo  da arquitetura do processador (CPU), pode ter outro diretório com bibliotecas específicas para esta arquitetura.
+/lib64 -> bibliotecas de 64bits
+
+/mnt     /media    /opt
+
+./mnt -> ponto de montagem temporário
+
+./media -> ponto de montagem para mídias removíveis (Cd-Rom, etc)
+
+./opt -> Destinado para aplicativos e softwares de terceiros. 
+
+
+/proc
+
+É um pseudo-filesystem, que é um sistema de arquivos virtual, que não existe fisicamente no disco.
+
+O sistema de arquivo /proc é utilizado para manipular informação de processos dos sistema e também do próprio kernel. 
+Vários comandos leêm informações de arquivos no /proc para trata e apresentar informações de fácil leitura para os usuários.
+
+/sbin 
+Este diretório contém arquivos essenciais ao sistema, como aplicativos e utilitários para a administração da máquina. Normalmente só o super usuário tem acesso a estes arquivos. 
+O diretório /sbin tipicamente contém arquivos essenciais para dar boot ao sistema de manutenção. 
+
+
+/srv
+O diretório /srv são os arquivos de serviços providos pelo sistema. Geralmente os subdiretórios existentes em /srv são por protocolo como /srv/www/srv/ftp-data,etc
+
+
+/tmp 
+O diretório /tmp é utilizado para arquivos temporários gerados por aplicativos e comandos. 
+Preferencialmente deve ser montado em uma partição separada, e ainda se puder em HDs SSDs.
+Os arquivos do diretpirio /tmp são apagados a cada carga do sistema. 
+
+
+/usr
+O diretório /usr é a segunda maior seção do sistema de arquivos. Os arquivos deste diretório podem ser compartilhados por diversos sistemas compatíveis. 
+
+./usr/bin -> comandos não essenciais disponíveis para todos os usuários.
+./usr/include -> arquivos de cabeçalho (C/C++ .h)
+
+./usr/lib -> Bibliotecas para os comandos em /usr/bin e /usr/sbin
+
+./usr/lib<qual> -> outro formato de bibliotecas (exemplo: lib64)
+
+./usr/local -> Destinado para arquivos locais
+
+./usr/sbin -> Comandos não essenciais mais destinados ao super-usuario
+
+./usr/share -> arquivos compartilhados de arquitetura
+
+./usr/src -> código-fonte (ex.Kernel)
+
+
+/var
+O diretório /var é a maior hierarquia de diretórios no Linux. Ele contém arquivos com informação variável. Ele inclui arquivos e diretórios de ordem administrativa, contas de e-mail, arquivos de log e arquivos temporários e transitórios. 
+Os principais diretórios do /var são: 
+./var/cache -> cache de aplictaivos. Pode ser apagado.
+./var/lib -> informação de estado de aplicação (dados que os programas manipulam enquanto são executados)
+./var/lock -> arquivos de informação de uso exclusivo de dispositivos e outros recursos.
+./var/log -> arquivos de log do sistema
+./var/mail -> Caixas postais dos usuários 
+./var/opt -> arquivos variáveis de softwares de terceiros. 
+./var/run -> Informações do sistema. Seu propósito foi movido para /run e existe por questões de compatibilidade.
+./var/spool -> Dados espertando para serem processados (e. Impressões)
+./var/tmp -> arquivos temporários que precisam ser preservados entre rebots
+/var/yp -> arquivos de dados do Network Information Service (NIS)
+
+
+Vamos abordar agora alguns conceitos importantes como:
+
+- O ´~´
+- Uso do cd
+- O .e o ...
+
+O til "~" serve de referência para o diretório HOME do usuário logado.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+ 
+
+
+
+
+
+ 
+
+
+ 
+
+
+
+   
  
 
 
