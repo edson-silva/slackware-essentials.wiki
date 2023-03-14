@@ -326,6 +326,102 @@ Comando MV (serve para mover ou renomear os arquivos). Vamos supor que eu queira
 
 eu dou o seguinte comando>  mv ../helloword.c  .  ( ou seja, vou mover helloword.c para o diretporio corrente).
 
+Arquivamento de Arquivos e Compactadores
+
+O Comando tar serve para juntar arquivos e diretorios em um unico arquivo. 
+
+comando:  tar cfv log.tar /var/log   (feito isto o meu linux vai criar o backup que eu poderei visualizar no comando ls -hl no qual eu vou colocar no arquivo log.tar
+ou tar tfv log.tar 
+e eu vejo meu arquivo o ls -lh var/
+ele preservou a estrutura dos diretórios
+
+xz pode ser usado para compactar
+bzip2 também pode ser usado para descompactar
+
+no comando:  tar cfvz log.tar.gz/var/log
+
+tar cfvj log.tar /var/log
+
+Observe que o bzip2 é mais lento que o gzip
+
+Comando: tar cfvj log.tar.xz /var/log
+
+comando: tar cfvj log.tar.xz /var/log
+
+comando tar xvzJ (J maiúsculo no tar se ele usar o xz)
+
+comando: tar xvJ log.tar.xz
+
+O gzip pode ser usado para compactar
+O bzip2 pode ser usado para compactar
+
+comando bzip2 log.tar
+
+O xz ele também pode ser usado para compactar
+
+xz -d log.tar.xz
+
+Procurando e extraindo dados de arquivos:
+
+Comando cat - lista o conteúdo de arquivos
+Comando Tac - lista o conteúdo de arquivos na ordem reversa
+Comando More - Comando more mostra o conteúdo de forma paginada
+
+Comando less - também pagina o conteúdo e permite buscar palavras.
+
+Comando sort - ordena um arquivo em ordem alfabética.
+
+O sort ordena números, mas pelo primeiro caracter, e não em ordem crescente. 
+
+comando sort -n numeros.txt  ( o sort ele não grava o arquivo, ele não altera o arquivo que você esta trabalhando). Para isto, eu teria que enviar para determinados arquivos ordenados. Para gravar em um arquivo eu teria que enviar para um outro arquivo.
+
+comando:  sort -n numeros.txt > numerosordenados.tx
+
+ai sim, dando um comando: cat numerosordenados.txt passa-se a ter a resposta.
+
+Outro comando é o wc ele imprime o numero de linhas, palavras e bytes de um determinado arquivo.
+
+wc -w feijoada.txt  ( conta o numero de palavras que existem em feijoada.txt)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
