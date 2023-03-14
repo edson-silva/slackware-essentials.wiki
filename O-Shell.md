@@ -428,7 +428,100 @@ buscar ou validar textos variáveis como>
 - Dados na coluna em um texto
 - Dados que estão entre <tags> </tags>
 - O número de CNPJ, RG, CPF, etc
-- Data e horário 
+- Data e horário; 
+
+Além de saber a diferença entre expressões regulares, é preciso ainda que saiba a diferença entre grep, egrep e fgrep.
+
+grep: pode ser usado para procurar expressões regulares simples.
+
+egrep: utilizado para procurar expressões regulares simples e avançadas.
+
+fgrep: não pode ser usado para procurar expressões regulares. Rápido em procurar coisas literais. 
+
+Vamos ver quais caracteres são utilizadas para expressões regulares:
+
+\ A contra-barra é utilizada para informar que o caractere imediatamente após, deve ser interpretado como literal.
+
+^ O acento circunflexo é utilizado para indicar o início de uma linha.
+
+$ O cifrão é utilizado para indicar o final de uma linha
+
+? Zero ou uma ocorrência do caracter são válidos
+
+* Zero ou uma ou mais ocorrências são válidas
+
++ Pelo menos uma ou mais ocorrências são válidas.
+
+O + ele não permite zero ocorrências. É necessário pelo menos uma.
+
+Verde|amarelo. O | representa o ou
+
+a {2} Procura por duas ocorrências do "a" consecutivas
+
+a {2,5} Procura ṕor duas até cinco ocorrẽncias do "a" consecutivas.
+
+
+Você também pode usar os colchetes [aeiou] Uma sequência de caracteres dentro de colchetes é interpretada como todos os caracteres individualmente são válidos para a busca. 
+
+[a-z] O sinal menos indica que um intervalo entre "a" e "z" são válidos.
+
+[0-9] Indica que qualquer número de zero a nove é válido para a busca
+
+E você precisa tomar cuidado com o chapelzinho dentro de colchetes, [âbc} isto indica que qualquer caracter menos os caracteres abc são válidos na busca.
+[^abc] Indica que qualquer caractere menos as letras a,b,c são válidas na busca.
+
+/palavra/ Indica que a palavra procurada deverá ser separada por espaços na esquerda e direita. 
+
+.   O ponto-final indica que qualquer caractere é válido, menos uma linha em branco.
+
+Vamos ver a diferença entre aspas simples e aspas duplas
+
+palavra="bonito"
+echo $palavra
+bonito
+
+grep
+
+cat /etc/passwd | grep uira (poderá ajudar a encontrar todas as ocorrências da palavra Uira)
+
+a primeira opção do grep que é preciso saber é o -i 
+o comando fica assim: grep uira /etc/passwd ( fará com que procure por maiúsculas ou minusculas da mesma expressão)
+
+comando grep "bash$" /etc/passwd (eu queto todo mundo cuja a última linha é bash)
+
+Uma opção importante é o -v ( o -v vai inverter a procura) Vai trazer todos os logins de usuário que não tem o shel como bash
+
+A opção -i para ignorar se é maiúsculo ou minúsculo e por isso vai fazer com que o grep demore bem mais.
+
+E também posso utilizaro grep para fazer procura em diretório.
+
+grep "umask" /etc/* ( vai procurar todos os arquivos que tem a palavra umask). Agora eu vou mandar para uma saída de erros.
+
+grep "umask" /etc/* 2>/dev/null (agora eu tenho os arquivos que contém o umask)
+
+O grep é muito útil para fazer procura simples por determinadas coisas dentro dos arquivos. O grep ele tem um irmão que é chamado por egrep e ele funciona vasicamente pelo egrep
+
+comando:  egrep "[0-9]{3}\.[0-9]{3}\.[0-9]{3}\.[0-9]{3}\" messages
+
+O certo é que esta expressão regular não esteja totalmente correta para encontrar um ip./   O numero ip pode ser desde 1.1.1.1 até 255.255.255.255   então podem ter várias variações dentro deste range.
+
+Vamos ver agora como é o uso do * ? e do + 
+
+comando: egrep "[lL]?" feijoada.txt
+
+comando: egrep "[lL]+" feijoada.txt ( se eu trocar por mais ele vai buscar somente de fato as palavras que tem a letra l - tanto faz maiúscula ou minúscula). Posso até tirar o mais e minha busca se mantém. 
+
+[^lL] chapeuzinho depois de uma chave significa negação. 
+
+comando: egrep "(Vader | walker)" starwars.txt ( nesta procura irá trazer vawer ou walker) 
+
+
+
+
+
+
+
+
 
 
 
