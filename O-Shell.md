@@ -251,6 +251,56 @@ Vamos abordar agora alguns conceitos importantes como:
 O til "~" serve de referência para o diretório HOME do usuário logado.
 
 
+Criar e mover arquivos e diretórios 
+
+O primeiro é o ls lista os diretórios e arquivos. Ele lista em colunas os diretórios. em alguns terminais que trabalham com cor.
+
+Temos também o ls -l  temos informações relativas às permissões daquele arquivo e diretório. Temos informaçoes sobre o dono do arquivo, do grupo e dos usuários. 
+
+Se eu quiser ver os arquivos escondidos eu preciso colocar um -a. E irão aparecer os arquivos escondidos. 
+
+Se eu der ls -la aula ele irá me mostrar o conteúdo do arquivo aula.
+
+Se eu colocar ls -dl aula ele vai me mostrar somente este diretório sem mostrar o conteúdo do diretório. 
+ 
+o Linux trabalha com a referência . (ponto) que significa que nós estamos tratando do diretório corrente. 
+ E o .. (ponto ponto) significa uma abrevisação do diretório anterior.
+
+Se eu der um ls .. eu virei o diretório raiz (se eu estiver no diretório /root) 
+
+Outro comando importante é o comando cd  (no cd pode-se trabalhar com caminhos relativos  ou seja ../tmp  ou posso trabalhar com caminhos absolutos.
+
+Toda vez que você der um cd ~ ele vai voltar para o diretório raiz, ou seja para o diretporio home do usuário. Algumas vezes para o /root
+
+mkdir - cria-se diretórios.
+podem ser criados vários diretórios dentro dos diretórios.
+
+se você der esta opção do mkdir -p dir1/dir2/diir3/dir4  você irá criar vários destes diretórios. 
+
+eu posso sair de vários arquivos utilizando o cd /
+ou posso utilizar o cd ..
+ou poderia sair daqui utilizando o ../../../  que faz referência ao diretório.
+
+#!/bin/bash diz ao shell que esse script deve ser interpretado pelo bash
+
+O Linux ele trata tudo como arquivo, até mesmo o diretório. Sendo assim, o comando file pode ser utilizado para qualquer conteúdo. 
+
+ 
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
 
 
 
