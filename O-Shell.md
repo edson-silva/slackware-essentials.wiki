@@ -285,7 +285,46 @@ ou poderia sair daqui utilizando o ../../../  que faz referência ao diretório.
 
 O Linux ele trata tudo como arquivo, até mesmo o diretório. Sendo assim, o comando file pode ser utilizado para qualquer conteúdo. 
 
- 
+O file pode ser utilizado para todos os conteúdos de todos os conteúdos de um determinado diretório. 
+
+Vamos então começar a falar sobre coringas:
+
+se eu der esta comando file /etc/*     (eu vou ver todos os meus tipos de arquivos do meu diretório etc, onde fica as configurações do sistema). File pode então ser utilizados para diretórios sem problema algum. 
+
+Um outro comando seria: ls -l /usr/bin/*.sh  (ou seja eu quero todos os arquivos de /usr/bin que terminam com sh) e ai vão ser listados todos os arquivos que terminam com sh. 
+
+Ou entao eu posso utilizar um outro comando: ls /usr/bin/*?h  ( neste caso irá listar todos os comandos que terminem com interrogação h. Ou seja, pode trazer antes de h qualquer letra.
+
+Ou então posso utilizar o seguinte comando:  ls /usr/bin/[a-n]*.?h  (neste cado posso listar os arquvios de /usr/bin/ que vão de a até n e terminem com h e tenham antes qualquer letra. 
+
+Podem então ser feitas várias combinações. 
+
+O próximo comando é o comando touch ele vai servir ou para criar arquivos ou para mudar a data de modificação de um determinado arquivo. 
+
+Comando:  touch -t 202305111225 hello  (modifica o ano, o mês, o dia, a hora e os minutos do arquivo hello)
+
+Também pode utilizar simplesmente touch hello e muda a data do arquivo para a data e hora de agora. Com o comando touch hello
+
+Comando cp que faz cópia de arquivos de um lado para o outro. 
+
+Para copiar algo, sempre precisa informar a origem e o destino dos arquivos. Todas as vezes que se copia era preciso dar a origem e o destino.
+
+Cp ../hello /root/diretorio
+
+cp ../meuscript  .   ( copia o arquivo meu escript para o diretório corrente).
+
+cp também pode ser utilizado com os coringas. (pode-se utilizar com as chaves, com o ponto de interrogação, com o asterisco).
+
+
+
+
+
+
+
+
+
+
+
 
 
 
