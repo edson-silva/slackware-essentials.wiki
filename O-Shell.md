@@ -316,6 +316,20 @@ cp ../meuscript  .   ( copia o arquivo meu escript para o diretório corrente).
 cp também pode ser utilizado com os coringas. (pode-se utilizar com as chaves, com o ponto de interrogação, com o asterisco).
 
 
+O cp tem uma opção menos i ( -i ) quando um arquivo já existe eu vou perguntar se ele deve subscrever ou não.  
+
+Se eu utilizar o comando: cp -rf /etc .  ( ele iria somente sobrescrever forçando sem perguntar nada). 
+
+Eu também posso utilizar o comando:  cp -ru /etc .  ( neste comando ele somente vai copiar os arquivos novos). 
+
+Comando MV (serve para mover ou renomear os arquivos). Vamos supor que eu queira mover um diretório para outro diretório corrente:
+
+eu dou o seguinte comando>  mv ../helloword.c  .  ( ou seja, vou mover helloword.c para o diretporio corrente).
+
+
+
+
+
 
 
 
