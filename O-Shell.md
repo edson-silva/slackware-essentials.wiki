@@ -516,7 +516,73 @@ comando: egrep "[lL]+" feijoada.txt ( se eu trocar por mais ele vai buscar somen
 comando: egrep "(Vader | walker)" starwars.txt ( nesta procura irá trazer vawer ou walker) 
 
 
+Condutores de Redirecionamento
 
+Existem três conceitos muito importantes no linux. O primeiro é a entrada padrão. Tudo que é o fluxo de dados que vai ser recebido, tratado e processado por um determinado programa. 
+
+Saída padrão - é tudo aquilo que o programa devolve, processa. Que coloca na tela ou terminal. Nós temos uma outra situação de saída padrão que é a saída de erros. Geralmente pode também separar a saída padrão da saída de erros.
+
+no ls /dev/std *
+
+Nós temos uma saída padrão  que é o /dev/stderr onde é sempre referenciado como 2. Toda vez que vemos uma saída como 2 nós temos a saída de erros. 
+
+A primeira situação que nós vamos ver aqui é a entrada padrão: nós podemos utilizar a entrada padrão de um determinado comando. 
+
+comando: ls -l | grep ( nós temos aqui um condutor que conduz a saída de um comando com a entrada de um comando tudo que tem a palavra numero).
+
+Um outro exemplo: 
+
+comando:  myxql -uroot -psenha -d banco < sql.txt ( este é um exemplo de uma entrada padrão) para um determinado programa, que você pode ter ai. 
+
+Se eu tiver um -ls > lista ( eu tenho aqui arquivos listados enviados para um arquivo chamado lista - sendo agravado através de uma lista padrão). 
+
+Esta lista padrão pode sobre uma adição com >> ( neste caso será adicionado na sequência)
+
+Eu também posso utilizar o cat para criar um arquivo. 
+
+comando: cat > arquivo
+
+(abre-se um arquivo e tudo que digitar pode ser gravado neste arquivo)
+depois o texto é enviado para um outro arquivo.
+
+comando:  cat numeros.txt | sort -n
+
+comando: find / ~user uiraribeiro 2>/dev/null  (o find procura os erros no usuário uiraribeiro e envia para o arquivo /dev/null)
+
+comando: ls -l | tee completa | grep err > parcial ( co comando tee lê alguma coisa do standard 
+
+comando: ls -l /etc | tee listacompleta | grep host  ( eu quero listar o conteúdo do diretório /etc e quero gravar em um diretório chamado lista completa, com todo o conteúdo de /etc e mandou para a saída padrão para que somente o que tivesse a palavra host fosse listado.
+
+Então o pipe (|) vai servir como junção de alguma coisa para outra coisa. Neste caso como parcial de um outro comando para ser executado em outro arquivo.
+
+Xargs - ele cria e executa linhas de comandos a partir da entrada padrão.  primeiro cria-se um diretório chamado teste, vou entrar dentro de teste. Primeiro se cria o diretório chamado teste, vou entrar dentro de teste e crio um diretório para cada usuário que eu tenho no linux.
+
+Comando: cat /etc/passwd | cut -d: -f1 | xargs mkdir ( como resultado tenho um diretório para cada usuario)
+
+comando: find / -name *.so | xargs ls -l  ( eu dou este comando e ele vai lista todas as informações - detalhes sobre as bibliotecas) se eu fosse dar somente o find sozinho eu teria somente uma lista com os arquivos. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
 
 
 
