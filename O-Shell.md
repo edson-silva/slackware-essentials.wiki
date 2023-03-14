@@ -383,6 +383,79 @@ Outro comando é o wc ele imprime o numero de linhas, palavras e bytes de um det
 
 wc -w feijoada.txt  ( conta o numero de palavras que existem em feijoada.txt)
 
+wc -c feijoada.txt ( conta o numero de caracteres de um arquivo)
+
+wc feijoada.txt ( se eu der o wc sem nada ele vai informar o numero de  linhas, palavras e caracteres de um determinado arquivo.
+
+comando: ls -al | wc -l
+
+Comando cut corta linhas de um arquivo.
+
+comando cut -d: -f1 cientistas.txt
+
+naqueles comandos que existem conteúdos separados por , ; o cut é muito útil. 
+
+vamos supor que eu queira somente a primeira linha de um seguinte arquivo:
+
+Desta forma eu dou o seguinte comando: cut -d: -f1 /etc/passwd  ( com este comando eu passo a ter uma lista somente com a primeira coluna)
+
+comando: cut -d: -f1,5/etc/passwd ( com este comando eu passo a ter uma lista com a primeira e com a 5 coluna).
+
+Em um outro comando:  wc -l messages
+
+comando head ( possibilita ver somente o início das linhas de um arquivo)
+
+A opção "-n" indica o numero de linhas do início do arquivo.
+
+O comando tail mostra a cauda, o final do arquivo.
+
+O comando head -n 50 messages 
+
+O tail é muito utilizado com a opção -f 
+
+Exemplo de comando:  tail -f /var/log/ngnix/acess.log  (tem-se aqui o log do servidor web - toda vez que um arquivo é imprementado surgem novas informações).
+
+Expressões Regulares:
+
+Uma expressão regular é um método formal de se especificar um padrão de texto a ser procurado em um ou mais arquivos. É uma composição de caracteres com funções especiais, que agrupados entre si com caracteres literais e números, podem formar uma expressão que o shell pode entender e buscar.
+
+As expressões regulares são úteis para:
+
+buscar ou validar textos variáveis como>
+- Numero de endereço IP
+- Endereço de E-mail
+- Endereço de Internet (URL)
+- Dados na coluna em um texto
+- Dados que estão entre <tags> </tags>
+- O número de CNPJ, RG, CPF, etc
+- Data e horário 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
