@@ -561,6 +561,123 @@ Comando: cat /etc/passwd | cut -d: -f1 | xargs mkdir ( como resultado tenho um d
 
 comando: find / -name *.so | xargs ls -l  ( eu dou este comando e ele vai lista todas as informações - detalhes sobre as bibliotecas) se eu fosse dar somente o find sozinho eu teria somente uma lista com os arquivos. 
 
+Diretiva # !
+
+A primeira característica de um script é a diretiva #!  que indica qual é o interpretador que será usado para ler e interpretar o script. Para scripts de shell, é comum #!/bin/bash ou #!/bin/sh
+
+Outros interpretadores podem ser invocados pela linha "#!":  #!/usr/bin/perl dentre outros
+
+No caso do script de shell, esta linha faz com que um novo processo do shell seja executado para interpretar o script
+
+ Herança 
+
+No caso de scripts de shell, quando um novo shell é invocado para interpretar e executar o script, há a herança de variáveis exportadas com o comando "export" do shell pai ( que chamou o scipt) e o shell filho ( que de fato executa o script).
+
+A herança é um caminho único de processo pai para processo filho. Um script não passa variáveis para o shell pai.
+
+Variáveis Especiais 
+
+Variáveis especiais que podem ser utilizadas:
+$0 - Retorna o nome do script que esta sendo executado.
+$1-$9 - Retorna os parâmetros passados na linha de comando.
+$# - Retorna o número de parâmetros passados.
+$? - Recupera o valor de retorno do último comando.
+$$ - Retorna o número do PID(Process ID) do processo em execução.
+
+Comando test 
+O Comando test é uma grande ferramenta para testar arquivos, permissões, textos, números, etc.
+
+Ele pode testar diversas condições através de expressões. Ele fornece o resultado do teste através da variável de retorno.
+
+If test
+
+O comando if serve para executar algo se determinada condição for satisfeita.
+Mas diferente de outras linguagens, no shell script  o if testa um comando e não uma condição.
+Para testar condições devemos utilizar o comando test em conjunto com o if.
+No if, os colchetes [ ] podem ser usados no lugar do comando test
+
+Alguns condições possíveis são:
+
+-eq Igual
+!= Diferente
+-gt Maior
+-lt Menor
+-d Se o arquivo for um diretório
+-e Se existir o arquivo
+-z se o arquivo estiver vazio
+-f se o arquivo contiver algum texto
+-o Se o usuário for dono do arquivo
+-r Se o arquivo pode ser lido
+-w Se o arquivo pode ser alterado
+-x Se o arquivo pode ser executado
+
+Uso de loops utilizando o for
+
+O comando for permite que laços sejam feitos, para que um ou mais comandos sejam executados, até que uma determinada variável percorra todos os valores de uma dada lista.
+
+for alguma coisa; do
+   faça algo
+   faça outra coisa
+done
+
+Uso de loops utilizando o while
+
+O while testa continuamente uma expressão, até que ela se torna falsa. 
+
+Exemplo:
+variável="valor"
+while[$variavel="valor"]; do
+   comando1
+   comando2
+done
+
+Comando echo imprime algo na tela
+#!/bin/bash
+
+echo "meu ID de usuario é: $UID"
+echo "Meu PID é: $$"
+echo "A variavel TESTE é: $TESTE"
+Autor="Uira Ribeiro"
+echo "O autor é $autor"
+
+depois executa ./script1
+
+mas antes muda as permissões com comando: chmod +x script1
+
+Uma variável só fica disponível para os programas se for exportada.
+
+usa-se o comando export Teste para que esta variável possa ser usada por outros programas.  
+
+Se dentro de um outro script utiliza-se uma variavel que foi criada anteriormente ocorre o que chamamos de herança. A herança somente pode ocorrer de pai para filho. A herança é de mão única, ela somente sai do processo pai para o processo filho. Qualquer coisa que seja criada no processo filho de variáveis vai ser perdido assim que o computador for desligado. 
+
+O -m cria o diretório home -d diz qual será o diretório home -c para comentário -s diz o shell
+
+Exemplo de código em Shell Script
+
+#!/bin/bash
+useradd -m -d/home/$1 -c"$2 $3" -s/bin/bash $1
+passwd $1
+
+
+depois é preciso trocar as permissões: chmod +x criarusuario 
+depois executa com o ./criausuario
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
